@@ -1,0 +1,96 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #b3abaf;
+}
+
+.brand {
+  justify-content: left;
+  font-size: 2.5rem;
+  font-weight: bolder;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 5ch;
+
+  color: rgb(0, 0, 0);
+  padding: 0.9rem;
+  margin: 1em;
+  border-style: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 1.375rem;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-weight: bold;
+}
+
+a:hover {
+  color: green;
+}
+
+main {
+  display: flex;
+}
+
+.food {
+  display: flex;
+  justify-content: left;
+  flex-direction: column;
+
+  font-size: 1.125rem;
+  font-weight: bolder;
+  text-align: center;
+}
+
+li {
+  background-color: #86a5a1;
+  color: rgb(0, 0, 0);
+  padding: 0.875rem;
+  margin: 0.5rem;
+  border-style: ridge;
+  border-radius: 8px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+article {
+  flex: stretch;
+}
+
+h1 {
+  font-size: 2.125rem;
+  font-weight: bolder;
+}
+
+.testimonial {
+  background-color: lightgray;
+  border-style: hidden;
+
+  font-style: italic;
+  font-size: 1.375rem;
+}
+
+p {
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  padding: 1.25rem;
+
+  font-size: 1.25rem;
+  color: white;
+}
